@@ -1,0 +1,269 @@
+format 1
+updated 2026-12-25
+official 2083
+source https://moha.gov.np/en/page/government-and-public-holidays-in-2083
+
+# One day per line: date (AD) | kind | English | Nepali | who has the day off, if not everyone (English | Nepali)
+# Kinds: holiday, national (a national day that is a holiday), festival, observance.
+# Add "expected" after the kind until the government publishes that year's list.
+# A corrected BS year can be given as: months 2084 31 31 32 31 31 30 30 30 29 30 30 30
+
+# 2081
+2024-04-13 | holiday | Nepali New Year · Chaite Chhath | नेपाली नयाँ वर्ष · चैते छठ
+2024-04-16 | festival | Chaite Dashain | चैते दशैँ
+2024-04-17 | holiday | Ram Navami | रामनवमी
+2024-04-23 | observance | Loktantra Diwas | लोकतन्त्र दिवस
+2024-05-01 | national | Labour Day | श्रमिक दिवस
+2024-05-08 | festival | Mother’s Day | आमाको मुख हेर्ने दिन
+2024-05-10 | festival | Akshaya Tritiya | अक्षय तृतीया
+2024-05-23 | holiday | Buddha Jayanti · Ubhauli | बुद्ध जयन्ती · उभौली
+2024-05-28 | national | Republic Day | गणतन्त्र दिवस
+2024-06-12 | festival | Sithi Nakha | सिथि नखः
+2024-06-17 | holiday | Eid al-Adha | बकर इद
+2024-06-29 | observance | National Paddy Day | राष्ट्रिय धान दिवस
+2024-07-13 | observance | Bhanu Jayanti | भानु जयन्ती
+2024-07-21 | festival | Guru Purnima | गुरु पूर्णिमा
+2024-08-03 | festival | Gathemangal | गठेमंगल
+2024-08-04 | festival | Bhoto Jatra | भोटो जात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2024-08-09 | festival | Nag Panchami | नाग पञ्चमी
+2024-08-19 | holiday | Janai Purnima · Raksha Bandhan | जनै पूर्णिमा · रक्षाबन्धन
+2024-08-20 | festival | Gai Jatra | गाईजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2024-08-26 | holiday | Krishna Janmashtami | श्रीकृष्ण जन्माष्टमी
+2024-09-02 | festival | Father’s Day | बुबाको मुख हेर्ने दिन
+2024-09-06 | festival | Haritalika Teej | हरितालिका तीज | women employees | महिला कर्मचारीलाई
+2024-09-08 | festival | Rishi Panchami | ऋषिपञ्चमी
+2024-09-17 | festival | Bishwakarma Puja · Indra Jatra | विश्वकर्मा पूजा · इन्द्रजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2024-09-19 | national | Constitution Day | संविधान दिवस
+2024-09-25 | festival | Jitiya | जितिया पर्व | women observing it | व्रत बस्ने महिलालाई
+2024-10-03 | holiday | Ghatasthapana | घटस्थापना
+2024-10-10 | holiday | Fulpati · Dashain | फूलपाती · दशैँ
+2024-10-11 | holiday | Maha Ashtami · Maha Navami | महाअष्टमी · महानवमी
+2024-10-12 | holiday | Vijaya Dashami · Dashain | विजया दशमी · दशैँ
+2024-10-13 | holiday | Dashain Holiday | दशैँ बिदा
+2024-10-14 | holiday | Dashain Holiday | दशैँ बिदा
+2024-10-16 | festival | Kojagrat Purnima | कोजाग्रत पूर्णिमा
+2024-10-30 | festival | Kaag Tihar | काग तिहार
+2024-10-31 | holiday | Laxmi Puja · Kukur Tihar | लक्ष्मी पूजा · कुकुर तिहार
+2024-11-01 | holiday | Gai Puja · Tihar | गाई पूजा · तिहार
+2024-11-02 | holiday | Gobardhan Puja · Mha Puja | गोवर्धन पूजा · म्हपूजा
+2024-11-03 | holiday | Bhai Tika | भाइटीका
+2024-11-04 | holiday | Tihar Holiday | तिहार बिदा
+2024-11-07 | holiday | Chhath Parva | छठ पर्व
+2024-11-12 | festival | Haribodhini Ekadashi | हरिबोधिनी एकादशी
+2024-11-18 | national | National day of mourning | राष्ट्रिय शोक दिवस
+2024-11-30 | festival | Bala Chaturdashi | बालाचतुर्दशी
+2024-12-06 | festival | Bibaha Panchami | विवाह पञ्चमी
+2024-12-15 | holiday | Udhauli · Yomari Punhi · Dhanya Purnima | उधौली · योमरी पुन्हि · धान्य पूर्णिमा
+2024-12-25 | holiday | Christmas Day | क्रिसमस डे
+2024-12-30 | holiday | Tamu Lhosar | तमु ल्होसार
+2025-01-11 | national | Prithvi Jayanti · National Unity Day | पृथ्वी जयन्ती · राष्ट्रिय एकता दिवस
+2025-01-13 | festival | Swasthani Brata begins | स्वस्थानी व्रत आरम्भ
+2025-01-14 | holiday | Maghe Sankranti · Maghi | माघे सङ्क्रान्ति · माघी
+2025-01-29 | national | Martyrs’ Day | सहिद दिवस
+2025-01-30 | holiday | Sonam Lhosar | सोनाम ल्होसार
+2025-02-03 | festival | Saraswati Puja | सरस्वती पूजा | schools and colleges | विद्यालय र कलेजमा
+2025-02-19 | national | Democracy Day | प्रजातन्त्र दिवस
+2025-02-26 | holiday | Maha Shivaratri | महाशिवरात्रि
+2025-02-28 | holiday | Gyalpo Lhosar | ग्याल्पो ल्होसार
+2025-03-08 | national | International Women’s Day | अन्तर्राष्ट्रिय महिला दिवस
+2025-03-13 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | hills and mountains | पहाडी र हिमाली जिल्लामा
+2025-03-14 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | Terai | तराईका जिल्लामा
+2025-03-29 | festival | Ghode Jatra | घोडेजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2025-03-31 | holiday | Eid al-Fitr | ईद उल फित्र
+2025-04-03 | festival | Chaite Chhath | चैते छठ
+2025-04-05 | festival | Chaite Dashain | चैते दशैँ
+2025-04-06 | holiday | Ram Navami | रामनवमी
+
+# 2082
+2025-04-14 | holiday | Nepali New Year | नेपाली नयाँ वर्ष
+2025-04-24 | observance | Loktantra Diwas | लोकतन्त्र दिवस
+2025-04-27 | festival | Mother’s Day | आमाको मुख हेर्ने दिन
+2025-04-30 | festival | Akshaya Tritiya | अक्षय तृतीया
+2025-05-01 | national | Labour Day | श्रमिक दिवस
+2025-05-12 | holiday | Buddha Jayanti · Ubhauli | बुद्ध जयन्ती · उभौली
+2025-05-29 | national | Republic Day | गणतन्त्र दिवस
+2025-06-01 | festival | Sithi Nakha · Bhoto Jatra | सिथि नखः · भोटो जात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2025-06-07 | holiday | Eid al-Adha | बकर इद
+2025-06-29 | observance | National Paddy Day | राष्ट्रिय धान दिवस
+2025-07-10 | festival | Guru Purnima | गुरु पूर्णिमा
+2025-07-13 | observance | Bhanu Jayanti | भानु जयन्ती
+2025-07-23 | festival | Gathemangal | गठेमंगल
+2025-07-29 | festival | Nag Panchami | नाग पञ्चमी
+2025-08-09 | holiday | Janai Purnima · Raksha Bandhan | जनै पूर्णिमा · रक्षाबन्धन
+2025-08-10 | festival | Gai Jatra | गाईजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2025-08-16 | holiday | Krishna Janmashtami | श्रीकृष्ण जन्माष्टमी
+2025-08-23 | festival | Father’s Day | बुबाको मुख हेर्ने दिन
+2025-08-26 | festival | Haritalika Teej | हरितालिका तीज | women employees | महिला कर्मचारीलाई
+2025-08-28 | festival | Rishi Panchami | ऋषिपञ्चमी
+2025-09-06 | festival | Indra Jatra | इन्द्रजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2025-09-15 | festival | Jitiya | जितिया पर्व | women observing it | व्रत बस्ने महिलालाई
+2025-09-17 | national | National day of mourning · Bishwakarma Puja | राष्ट्रिय शोक दिवस · विश्वकर्मा पूजा
+2025-09-19 | national | Constitution Day | संविधान दिवस
+2025-09-22 | holiday | Ghatasthapana | घटस्थापना
+2025-09-29 | holiday | Fulpati · Dashain | फूलपाती · दशैँ
+2025-09-30 | holiday | Maha Ashtami · Dashain | महाअष्टमी · दशैँ
+2025-10-01 | holiday | Maha Navami · Dashain | महानवमी · दशैँ
+2025-10-02 | holiday | Vijaya Dashami · Dashain | विजया दशमी · दशैँ
+2025-10-03 | holiday | Dashain Holiday | दशैँ बिदा
+2025-10-04 | holiday | Dashain Holiday | दशैँ बिदा
+2025-10-06 | festival | Kojagrat Purnima | कोजाग्रत पूर्णिमा
+2025-10-19 | festival | Kaag Tihar | काग तिहार
+2025-10-20 | holiday | Laxmi Puja · Kukur Tihar | लक्ष्मी पूजा · कुकुर तिहार
+2025-10-21 | holiday | Gai Puja · Tihar | गाई पूजा · तिहार
+2025-10-22 | holiday | Gobardhan Puja · Mha Puja | गोवर्धन पूजा · म्हपूजा
+2025-10-23 | holiday | Bhai Tika | भाइटीका
+2025-10-24 | holiday | Tihar Holiday | तिहार बिदा
+2025-10-27 | holiday | Chhath Parva | छठ पर्व
+2025-11-01 | festival | Haribodhini Ekadashi | हरिबोधिनी एकादशी
+2025-11-19 | festival | Bala Chaturdashi | बालाचतुर्दशी
+2025-11-25 | festival | Bibaha Panchami | विवाह पञ्चमी
+2025-12-04 | holiday | Udhauli · Yomari Punhi · Dhanya Purnima | उधौली · योमरी पुन्हि · धान्य पूर्णिमा
+2025-12-25 | holiday | Christmas Day | क्रिसमस डे
+2025-12-30 | holiday | Tamu Lhosar | तमु ल्होसार
+2026-01-03 | festival | Swasthani Brata begins | स्वस्थानी व्रत आरम्भ
+2026-01-11 | national | Prithvi Jayanti · National Unity Day | पृथ्वी जयन्ती · राष्ट्रिय एकता दिवस
+2026-01-15 | holiday | Maghe Sankranti · Maghi | माघे सङ्क्रान्ति · माघी
+2026-01-19 | holiday | Sonam Lhosar | सोनाम ल्होसार
+2026-01-23 | festival | Saraswati Puja | सरस्वती पूजा | schools and colleges | विद्यालय र कलेजमा
+2026-01-30 | national | Martyrs’ Day | सहिद दिवस
+2026-02-15 | holiday | Maha Shivaratri | महाशिवरात्रि
+2026-02-18 | holiday | Gyalpo Lhosar | ग्याल्पो ल्होसार
+2026-02-19 | national | Democracy Day | प्रजातन्त्र दिवस
+2026-03-02 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | hills and mountains | पहाडी र हिमाली जिल्लामा
+2026-03-03 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | Terai | तराईका जिल्लामा
+2026-03-04 | national | Election holiday | निर्वाचन बिदा
+2026-03-05 | national | General election | प्रतिनिधि सभा निर्वाचन
+2026-03-06 | national | Election holiday | निर्वाचन बिदा
+2026-03-08 | national | International Women’s Day | अन्तर्राष्ट्रिय महिला दिवस
+2026-03-18 | festival | Ghode Jatra | घोडेजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2026-03-21 | holiday | Eid al-Fitr | ईद उल फित्र
+2026-03-23 | festival | Chaite Chhath | चैते छठ
+2026-03-26 | festival | Chaite Dashain | चैते दशैँ
+2026-03-27 | holiday | Ram Navami | रामनवमी
+
+# 2083
+2026-04-14 | holiday | Nepali New Year | नेपाली नयाँ वर्ष
+2026-04-17 | festival | Mother’s Day | आमाको मुख हेर्ने दिन
+2026-04-20 | festival | Akshaya Tritiya | अक्षय तृतीया
+2026-04-24 | observance | Loktantra Diwas | लोकतन्त्र दिवस
+2026-05-01 | holiday | Buddha Jayanti · Ubhauli · Labour Day | बुद्ध जयन्ती · उभौली · श्रमिक दिवस
+2026-05-28 | holiday | Eid al-Adha | बकर इद
+2026-05-29 | national | Republic Day | गणतन्त्र दिवस
+2026-06-20 | festival | Sithi Nakha · Bhoto Jatra | सिथि नखः · भोटो जात्रा
+2026-06-29 | observance | National Paddy Day | राष्ट्रिय धान दिवस
+2026-07-13 | observance | Bhanu Jayanti | भानु जयन्ती
+2026-07-29 | festival | Guru Purnima | गुरु पूर्णिमा
+2026-08-11 | festival | Gathemangal | गठेमंगल
+2026-08-17 | festival | Nag Panchami | नाग पञ्चमी
+2026-08-28 | holiday | Janai Purnima · Raksha Bandhan | जनै पूर्णिमा · रक्षाबन्धन
+2026-08-29 | festival | Gai Jatra | गाईजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2026-09-04 | holiday | Krishna Janmashtami · Gaura Parva | श्रीकृष्ण जन्माष्टमी · गौरा पर्व
+2026-09-11 | festival | Father’s Day | बुबाको मुख हेर्ने दिन
+2026-09-14 | festival | Haritalika Teej | हरितालिका तीज | women employees | महिला कर्मचारीलाई
+2026-09-15 | festival | Rishi Panchami | ऋषिपञ्चमी
+2026-09-17 | festival | Bishwakarma Puja | विश्वकर्मा पूजा
+2026-09-19 | national | Constitution Day | संविधान दिवस
+2026-09-25 | festival | Indra Jatra | इन्द्रजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2026-10-04 | festival | Jitiya | जितिया पर्व | women observing it | व्रत बस्ने महिलालाई
+2026-10-11 | holiday | Ghatasthapana | घटस्थापना
+2026-10-17 | holiday | Fulpati · Dashain | फूलपाती · दशैँ
+2026-10-18 | holiday | Maha Ashtami · Dashain | महाअष्टमी · दशैँ
+2026-10-19 | holiday | Dashain Holiday | दशैँ बिदा
+2026-10-20 | holiday | Maha Navami · Dashain | महानवमी · दशैँ
+2026-10-21 | holiday | Vijaya Dashami · Dashain | विजया दशमी · दशैँ
+2026-10-22 | holiday | Dashain Holiday | दशैँ बिदा
+2026-10-23 | holiday | Dashain Holiday | दशैँ बिदा
+2026-10-25 | festival | Kojagrat Purnima | कोजाग्रत पूर्णिमा
+2026-11-07 | festival | Kaag Tihar | काग तिहार
+2026-11-08 | holiday | Laxmi Puja · Kukur Tihar | लक्ष्मी पूजा · कुकुर तिहार
+2026-11-09 | holiday | Gai Puja · Tihar | गाई पूजा · तिहार
+2026-11-10 | holiday | Gobardhan Puja · Mha Puja | गोवर्धन पूजा · म्हपूजा
+2026-11-11 | holiday | Bhai Tika | भाइटीका
+2026-11-12 | holiday | Tihar Holiday | तिहार बिदा
+2026-11-15 | holiday | Chhath Parva | छठ पर्व
+2026-11-20 | festival | Haribodhini Ekadashi | हरिबोधिनी एकादशी
+2026-12-07 | festival | Bala Chaturdashi | बालाचतुर्दशी
+2026-12-14 | festival | Bibaha Panchami | विवाह पञ्चमी
+2026-12-24 | holiday | Udhauli · Yomari Punhi · Dhanya Purnima | उधौली · योमरी पुन्हि · धान्य पूर्णिमा
+2026-12-25 | holiday | Christmas Day | क्रिसमस डे
+2026-12-30 | holiday | Tamu Lhosar | तमु ल्होसार
+2027-01-11 | national | Prithvi Jayanti · National Unity Day | पृथ्वी जयन्ती · राष्ट्रिय एकता दिवस
+2027-01-15 | holiday | Maghe Sankranti · Maghi | माघे सङ्क्रान्ति · माघी
+2027-01-22 | festival | Swasthani Brata begins | स्वस्थानी व्रत आरम्भ
+2027-01-30 | national | Martyrs’ Day | सहिद दिवस
+2027-02-07 | holiday | Sonam Lhosar | सोनाम ल्होसार
+2027-02-11 | festival | Saraswati Puja | सरस्वती पूजा | schools and colleges | विद्यालय र कलेजमा
+2027-02-19 | national | Democracy Day | प्रजातन्त्र दिवस
+2027-03-06 | holiday | Maha Shivaratri | महाशिवरात्रि
+2027-03-08 | national | International Women’s Day | अन्तर्राष्ट्रिय महिला दिवस
+2027-03-09 | holiday | Gyalpo Lhosar | ग्याल्पो ल्होसार
+2027-03-10 | holiday expected | Eid al-Fitr | ईद उल फित्र
+2027-03-21 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | hills and mountains | पहाडी र हिमाली जिल्लामा
+2027-03-22 | holiday | Holi · Fagu Purnima | होली · फागु पूर्णिमा | Terai | तराईका जिल्लामा
+2027-04-06 | festival | Ghode Jatra | घोडेजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2027-04-12 | festival | Chaite Chhath | चैते छठ
+
+# 2084
+2027-04-14 | holiday | Nepali New Year | नेपाली नयाँ वर्ष
+2027-04-15 | holiday expected | Ram Navami | रामनवमी
+2027-04-24 | observance | Loktantra Diwas | लोकतन्त्र दिवस
+2027-05-01 | national | Labour Day | श्रमिक दिवस
+2027-05-06 | festival expected | Mother’s Day | आमाको मुख हेर्ने दिन
+2027-05-09 | festival expected | Akshaya Tritiya | अक्षय तृतीया
+2027-05-17 | holiday expected | Eid al-Adha | बकर इद
+2027-05-20 | holiday expected | Buddha Jayanti · Ubhauli | बुद्ध जयन्ती · उभौली
+2027-05-29 | national | Republic Day | गणतन्त्र दिवस
+2027-06-10 | festival expected | Sithi Nakha | सिथि नखः
+2027-06-29 | observance | National Paddy Day | राष्ट्रिय धान दिवस
+2027-07-13 | observance | Bhanu Jayanti | भानु जयन्ती
+2027-07-18 | festival expected | Guru Purnima | गुरु पूर्णिमा
+2027-08-01 | festival expected | Gathemangal | गठेमंगल
+2027-08-06 | festival expected | Nag Panchami | नाग पञ्चमी
+2027-08-17 | holiday expected | Janai Purnima · Raksha Bandhan | जनै पूर्णिमा · रक्षाबन्धन
+2027-08-18 | festival expected | Gai Jatra | गाईजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2027-08-24 | holiday expected | Krishna Janmashtami | श्रीकृष्ण जन्माष्टमी
+2027-08-31 | festival expected | Father’s Day | बुबाको मुख हेर्ने दिन
+2027-09-03 | festival expected | Haritalika Teej | हरितालिका तीज | women employees | महिला कर्मचारीलाई
+2027-09-04 | festival expected | Rishi Panchami | ऋषिपञ्चमी
+2027-09-14 | festival expected | Indra Jatra | इन्द्रजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2027-09-17 | festival | Bishwakarma Puja | विश्वकर्मा पूजा
+2027-09-19 | national | Constitution Day | संविधान दिवस
+2027-09-23 | festival expected | Jitiya | जितिया पर्व | women observing it | व्रत बस्ने महिलालाई
+2027-09-30 | holiday expected | Ghatasthapana | घटस्थापना
+2027-10-06 | holiday expected | Fulpati · Dashain | फूलपाती · दशैँ
+2027-10-07 | holiday expected | Maha Ashtami · Dashain | महाअष्टमी · दशैँ
+2027-10-08 | holiday expected | Maha Navami · Dashain | महानवमी · दशैँ
+2027-10-09 | holiday expected | Vijaya Dashami · Dashain | विजया दशमी · दशैँ
+2027-10-10 | holiday expected | Dashain Holiday | दशैँ बिदा
+2027-10-11 | holiday expected | Dashain Holiday | दशैँ बिदा
+2027-10-15 | festival expected | Kojagrat Purnima | कोजाग्रत पूर्णिमा
+2027-10-27 | festival expected | Kaag Tihar | काग तिहार
+2027-10-28 | festival expected | Kukur Tihar | कुकुर तिहार
+2027-10-29 | holiday expected | Laxmi Puja · Tihar | लक्ष्मी पूजा · तिहार
+2027-10-30 | holiday expected | Gobardhan Puja · Mha Puja | गोवर्धन पूजा · म्हपूजा
+2027-10-31 | holiday expected | Bhai Tika | भाइटीका
+2027-11-01 | holiday expected | Tihar Holiday | तिहार बिदा
+2027-11-04 | holiday expected | Chhath Parva | छठ पर्व
+2027-11-09 | festival expected | Haribodhini Ekadashi | हरिबोधिनी एकादशी
+2027-11-27 | festival expected | Bala Chaturdashi | बालाचतुर्दशी
+2027-12-03 | festival expected | Bibaha Panchami | विवाह पञ्चमी
+2027-12-13 | holiday expected | Udhauli · Yomari Punhi · Dhanya Purnima | उधौली · योमरी पुन्हि · धान्य पूर्णिमा
+2027-12-25 | holiday | Christmas Day | क्रिसमस डे
+2027-12-30 | holiday | Tamu Lhosar | तमु ल्होसार
+2028-01-11 | national | Prithvi Jayanti · National Unity Day | पृथ्वी जयन्ती · राष्ट्रिय एकता दिवस
+2028-01-12 | festival expected | Swasthani Brata begins | स्वस्थानी व्रत आरम्भ
+2028-01-14 | holiday | Maghe Sankranti · Maghi | माघे सङ्क्रान्ति · माघी
+2028-01-27 | holiday expected | Sonam Lhosar | सोनाम ल्होसार
+2028-01-29 | national | Martyrs’ Day | सहिद दिवस
+2028-02-01 | festival expected | Saraswati Puja | सरस्वती पूजा | schools and colleges | विद्यालय र कलेजमा
+2028-02-19 | national | Democracy Day | प्रजातन्त्र दिवस
+2028-02-23 | holiday expected | Maha Shivaratri | महाशिवरात्रि
+2028-02-26 | holiday expected | Gyalpo Lhosar | ग्याल्पो ल्होसार
+2028-02-27 | holiday expected | Eid al-Fitr | ईद उल फित्र
+2028-03-08 | national | International Women’s Day | अन्तर्राष्ट्रिय महिला दिवस
+2028-03-10 | holiday expected | Holi · Fagu Purnima | होली · फागु पूर्णिमा | hills and mountains | पहाडी र हिमाली जिल्लामा
+2028-03-11 | holiday expected | Holi · Fagu Purnima | होली · फागु पूर्णिमा | Terai | तराईका जिल्लामा
+2028-03-25 | festival expected | Ghode Jatra | घोडेजात्रा | Kathmandu Valley | काठमाडौं उपत्यकामा
+2028-03-31 | festival expected | Chaite Chhath | चैते छठ
+2028-04-03 | festival expected | Chaite Dashain | चैते दशैँ
+2028-04-04 | holiday expected | Ram Navami | रामनवमी
